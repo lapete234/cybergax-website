@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBERGAX - Settings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>CYBERGAX</h2>
+                <span class="owner">by LA-PETE</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="vision.html" class="nav-link">Vision</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="testimonial.html" class="nav-link">Testimonials</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="settings.html" class="nav-link active">Settings</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1>Settings</h1>
+                <p>Customize your CYBERGAX experience</p>
+            </div>
+        </section>
+
+        <section class="settings-section">
+            <div class="container">
+                <div class="settings-grid">
+                    <div class="settings-sidebar">
+                        <ul class="settings-nav">
+                            <li><a href="#profile" class="settings-link active" data-tab="profile">Profile</a></li>
+                            <li><a href="#security" class="settings-link" data-tab="security">Security</a></li>
+                            <li><a href="#notifications" class="settings-link" data-tab="notifications">Notifications</a></li>
+                            <li><a href="#preferences" class="settings-link" data-tab="preferences">Preferences</a></li>
+                            <li><a href="#billing" class="settings-link" data-tab="billing">Billing</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="settings-content">
+                        <div class="settings-tab active" id="profile">
+                            <h2>Profile Settings</h2>
+                            <form class="settings-form">
+                                <div class="form-group">
+                                    <label for="fullName">Full Name</label>
+                                    <input type="text" id="fullName" name="fullName" value="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" value="john@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="company">Company</label>
+                                    <input type="text" id="company" name="company" value="Tech Corp">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" value="+1 (555) 123-4567">
+                                </div>
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </form>
+                        </div>
+
+                        <div class="settings-tab" id="security">
+                            <h2>Security Settings</h2>
+                            <div class="security-options">
+                                <div class="security-item">
+                                    <div class="security-info">
+                                        <h3>Two-Factor Authentication</h3>
+                                        <p>Add an extra layer of security to your account</p>
+                                    </div>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+                                <div class="security-item">
+                                    <div class="security-info">
+                                        <h3>Login Notifications</h3>
+                                        <p>Get notified when someone logs into your account</p>
+                                    </div>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+                                <div class="security-item">
+                                    <div class="security-info">
+                                        <h3>Session Timeout</h3>
+                                        <p>Automatically log out after inactivity</p>
+                                    </div>
+                                    <select class="form-select">
+                                        <option value="15">15 minutes</option>
+                                        <option value="30" selected>30 minutes</option>
+                                        <option value="60">1 hour</option>
+                                        <option value="120">2 hours</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn-secondary">Change Password</button>
+                            </div>
+                        </div>
+
+                        <div class="settings-tab" id="notifications">
+                            <h2>Notification Settings</h2>
+                            <div class="notification-options">
+                                <div class="notification-group">
+                                    <h3>Email Notifications</h3>
+                                    <div class="notification-item">
+                                        <span>Security alerts</span>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="notification-item">
+                                        <span>System updates</span>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="notification-item">
+                                        <span>Marketing emails</span>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox">
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="notification-group">
+                                    <h3>Push Notifications</h3>
+                                    <div class="notification-item">
+                                        <span>Threat alerts</span>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="notification-item">
+                                        <span>System status</span>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="settings-tab" id="preferences">
+                            <h2>Preferences</h2>
+                            <div class="preferences-options">
+                                <div class="preference-item">
+                                    <label for="theme">Theme</label>
+                                    <select id="theme" class="form-select">
+                                        <option value="dark" selected>Dark</option>
+                                        <option value="light">Light</option>
+                                        <option value="auto">Auto</option>
+                                    </select>
+                                </div>
+                                <div class="preference-item">
+                                    <label for="language">Language</label>
+                                    <select id="language" class="form-select">
+                                        <option value="en" selected>English</option>
+                                        <option value="es">Spanish</option>
+                                        <option value="fr">French</option>
+                                        <option value="de">German</option>
+                                    </select>
+                                </div>
+                                <div class="preference-item">
+                                    <label for="timezone">Timezone</label>
+                                    <select id="timezone" class="form-select">
+                                        <option value="UTC-8">Pacific Time (UTC-8)</option>
+                                        <option value="UTC-5" selected>Eastern Time (UTC-5)</option>
+                                        <option value="UTC">UTC</option>
+                                        <option value="UTC+1">Central European Time (UTC+1)</option>
+                                    </select>
+                                </div>
+                                <div class="preference-item">
+                                    <label for="dateFormat">Date Format</label>
+                                    <select id="dateFormat" class="form-select">
+                                        <option value="MM/DD/YYYY" selected>MM/DD/YYYY</option>
+                                        <option value="DD/MM/YYYY">DD/MM/YYYY</option>
+                                        <option value="YYYY-MM-DD">YYYY-MM-DD</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="settings-tab" id="billing">
+                            <h2>Billing & Subscription</h2>
+                            <div class="billing-info">
+                                <div class="current-plan">
+                                    <h3>Current Plan</h3>
+                                    <div class="plan-details">
+                                        <div class="plan-name">Professional Plan</div>
+                                        <div class="plan-price">$79/month</div>
+                                        <div class="plan-status">Active</div>
+                                    </div>
+                                    <button class="btn btn-outline">Change Plan</button>
+                                </div>
+                                <div class="payment-method">
+                                    <h3>Payment Method</h3>
+                                    <div class="card-info">
+                                        <div class="card-details">
+                                            <span>**** **** **** 1234</span>
+                                            <span>Expires 12/25</span>
+                                        </div>
+                                        <button class="btn btn-secondary">Update Card</button>
+                                    </div>
+                                </div>
+                                <div class="billing-history">
+                                    <h3>Billing History</h3>
+                                    <div class="invoice-list">
+                                        <div class="invoice-item">
+                                            <span>January 2024</span>
+                                            <span>$79.00</span>
+                                            <a href="#" class="download-link">Download</a>
+                                        </div>
+                                        <div class="invoice-item">
+                                            <span>December 2023</span>
+                                            <span>$79.00</span>
+                                            <a href="#" class="download-link">Download</a>
+                                        </div>
+                                        <div class="invoice-item">
+                                            <span>November 2023</span>
+                                            <span>$79.00</span>
+                                            <a href="#" class="download-link">Download</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CYBERGAX by LA-PETE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
